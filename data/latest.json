@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T05:42:08+09:00",
+  "updated_at": "2026-12-03T04:35:01+09:00",
   "season": 2026,
-  "target_date": "2026-12-02",
+  "target_date": "2026-12-03",
   "sources": {
     "standings": "npb.jp",
     "team_stats": "npb.jp",
@@ -280,14 +280,14 @@
       "weather": {
         "park": "甲子園",
         "dome": false,
-        "temp": 16.5,
-        "pop": 0,
-        "wind_speed": 1.1,
-        "wind_deg": 214,
-        "hamakaze": 1.1,
-        "at": "2026-12-02T14:00"
+        "temp": 18.8,
+        "pop": 88,
+        "wind_speed": 3.7,
+        "wind_deg": 237,
+        "hamakaze": 3.6,
+        "at": "2026-12-03T14:00"
       },
-      "wind": 1.1
+      "wind": 3.6
     }
   ],
   "players": {
