@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T19:47:18+09:00",
+  "updated_at": "2026-12-03T23:48:35+09:00",
   "season": 2026,
   "target_date": "2026-12-03",
   "sources": {
@@ -281,7 +281,7 @@
         "park": "甲子園",
         "dome": false,
         "temp": 14.9,
-        "pop": 100,
+        "pop": 96,
         "wind_speed": 1.3,
         "wind_deg": 203,
         "hamakaze": 1.2,
