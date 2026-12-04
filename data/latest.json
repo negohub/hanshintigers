@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:31:10+09:00",
+  "updated_at": "2026-12-05T05:32:36+09:00",
   "season": 2026,
   "target_date": "2026-12-05",
   "sources": {
@@ -282,12 +282,12 @@
         "dome": false,
         "temp": 15.0,
         "pop": 0,
-        "wind_speed": 0.4,
-        "wind_deg": 214,
-        "hamakaze": 0.4,
+        "wind_speed": 0.3,
+        "wind_deg": 90,
+        "hamakaze": 0.0,
         "at": "2026-12-05T14:00"
       },
-      "wind": 0.4
+      "wind": 0.0
     }
   ],
   "players": {
