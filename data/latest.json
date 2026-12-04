@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:01:35+09:00",
+  "updated_at": "2026-12-04T21:23:33+09:00",
   "season": 2026,
   "target_date": "2026-12-04",
   "sources": {
@@ -280,14 +280,14 @@
       "weather": {
         "park": "甲子園",
         "dome": false,
-        "temp": 12.7,
+        "temp": 12.2,
         "pop": 0,
-        "wind_speed": 3.1,
-        "wind_deg": 213,
-        "hamakaze": 3.0,
+        "wind_speed": 2.4,
+        "wind_deg": 199,
+        "hamakaze": 2.2,
         "at": "2026-12-04T14:00"
       },
-      "wind": 3.0
+      "wind": 2.2
     }
   ],
   "players": {
